@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Urvee Sardeshpande
 
-<!--
-**urvees2119/urvees2119** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Financial Economics postgraduate (GIPE), bridging quantitative modeling with clear stakeholder communication. 
 
-Here are some ideas to get you started:
+I turn messy financial and market data into normalized pricing models and automated, decision-ready reports.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Core Stack:** Python · R · SQL · Google Apps Script · Excel · Power BI
+
+**Featured Work:**
+- **IEMS (Indian Equity Market Intelligence Suite):** Three-index composite framework (Valuation, Liquidity, Stress) built across 30 years of daily NSE NIFTY-50 data.
+- **Weekly Market Roundup Automation:** Automated performance tracking across Indian & global equities (1W, 1Q, 1Y) and sectoral breakdowns.
+- **AllocateWise:** Rules-based asset allocation engine mapped to demographics, risk appetite, investment horizon, and financial goals.
+
+**Links:** [LinkedIn](https://www.linkedin.com/in/urvee-sardeshpande) · Substack *(coming soon)* · Portfolio *(coming soon)*
